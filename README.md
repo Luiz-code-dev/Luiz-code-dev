@@ -7,7 +7,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-eduardo-270204a3)
-[![Codevelop](https://img.shields.io/badge/cdsolutions.com.br-1e1b4b?style=flat-square&logo=googlechrome&logoColor=white)](https://www.cdsolutions.com.br)
+[![Codevelop](https://img.shields.io/badge/cdsolutions.com.br-1e1b4b?style=flat-square&logo=googlechrome&logoColor=white)](https://www.codevelop.com.br)
 [![Email](https://img.shields.io/badge/luiz.melo@cdsolutions.com.br-4f46e5?style=flat-square&logo=maildotru&logoColor=white)](mailto:luiz.melo@cdsolutions.com.br)
 ![Salvador](https://img.shields.io/badge/Salvador%20·%20BA%20·%20Brasil-0b1020?style=flat-square&logo=googlemaps&logoColor=white)
 
